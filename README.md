@@ -119,4 +119,4 @@ Organizations and e-commerce managers can directly utilize this dashboard to:
 
 1. **Clone the Repository:**
    ```bash
-   git clone [git clone https://github.com/Dev-Abhi-git/gopal-ecom-sales.git]
+   git clone [https://github.com/Dev-Abhi-git/gopal-ecom-sales.git]
